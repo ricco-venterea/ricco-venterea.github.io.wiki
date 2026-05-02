@@ -6,7 +6,7 @@ Quotes: _pages/quotes.md
 
 Homepage: _config.yaml
 
-Map: files/
+Map & CV: files/
 
 Biography: _pages/about.md
 
